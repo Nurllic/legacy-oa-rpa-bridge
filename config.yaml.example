@@ -1,0 +1,8 @@
+# 目标协作平台多维表格同步配置（复制为 config.yaml 后填写真实值）
+target_table:
+  api_base: "https://api.your-collaboration-platform.example.com"  # 目标平台 API 基址
+  app_key: "your_app_key"
+  app_secret: "your_app_secret"
+  base_id: "your_base_id"          # 多维表格 baseId（旧称 workbook_id）
+  sheet_id: "your_sheet_id"
+  operator_id: "your_operator_union_id"
